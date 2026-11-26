@@ -1,4 +1,4 @@
-# Influencer Products – Responsive Landing Page 
+# Influencer Products – Responsive Landing Page   
 
 A responsive product showcase website built with HTML5 and CSS3. This project demonstrates front-end layout design, product presentation, responsive web design, and the use of CSS Grid and Flexbox.
 

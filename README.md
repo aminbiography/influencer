@@ -84,12 +84,38 @@ A footer section containing project branding and social presentation elements.
 
 ```text
 influencer/
+│
 ├── images/
-│   └── Product and banner images
+│   ├── action.png
+│   ├── airpod.png
+│   ├── camera.png
+│   ├── drone.png
+│   ├── gear.png
+│   ├── header_bg.svg
+│   ├── lights.png
+│   ├── main-camera.png
+│   ├── mic.png
+│   ├── setup.png
+│   ├── single-light.png
+│   └── tripod.png
+│
 ├── logos/
-│   └── Company logo assets
+│   ├── Alibaba.svg
+│   ├── Amazon.svg
+│   ├── Daraz.pk Logo.svg
+│   ├── Ebay.svg
+│   ├── Rakuten.svg
+│   ├── Target.svg
+│   └── Walmart.svg
+│
+├── project-resources/
+│   └── 01/
+│       ├── influencer-gears.fig
+│       └── influencer-gears.png
+│
 ├── styles/
 │   └── influencer.css
+│
 ├── index.html
 └── README.md
 ```

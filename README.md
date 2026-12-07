@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-08-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 08">
-  <img src="https://img.shields.io/badge/Development-Figma%20to%20Code-purple?style=for-the-badge" alt="Figma to Code">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-08-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 08">
+  <img src="https://img.shields.io/badge/Development-Figma%20to%20Code-purple?style=for-the-badge&labelColor=green" alt="Figma to Code">
 </p>
 
 ---
